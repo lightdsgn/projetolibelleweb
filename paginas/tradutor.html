@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tradutor - Projeto Libelle</title>
+        <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="../img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    
+<header class="topbar">
+<div id="loginOverlay" class="login-overlay">
+    <div class="login-modal anim-wrapper delay-1">
+        <button class="login-close" onclick="fecharLogin()">×</button>
+        <img src="../img/logopretahz.png" alt="">
+
+        <h2 style="font-family: Clab; margin-bottom: 20px; font-size: 30px;">Faça seu login</h2>
+
+        <input type="email" placeholder="E-mail">
+        <input type="password" placeholder="Senha">
+        <div class="login-opcoes"> 
+            <a style="text-align: left;" id="recsenha" href="">Esqueceu a senha? <b style="color: var(--vermelho);">Recupere aqui</b></a>
+        </div>
+       
+        
+
+        <button class="btn-login">ENTRAR</button>
+
+        <div class="login-footer">
+            <a id="cadastro" href="#">Não tem uma conta? <b>Cadastre-se</b></a>
+        </div>
+    </div>
+</div>
+
+<header class="topbar">
+    <div class="container flex-between">
+        <div class="anim-wrapper delay-1">
+            <img src="../img/LOGO BRANCA.png" class="logo" alt="Logo do Projeto Libelle">
+        </div>
+
+        <nav class="menu anim-wrapper delay-2" aria-label="Navegação principal">
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="tradutor.html"  class="active">Tradutor</a></li>
+                <li><a href="acervo.html">Acervo</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+            </ul>
+        </nav>
+
+        <div class="anim-wrapper delay-3">
+            <a class="login-btn" href="#" onclick="abrirLogin()">Login</a>
+
+
+        </div>
+    </div>
+</header>
+
+<section class="hero" style="height: 210px; border: none; ">
+
+    <div  class="hero-overlay"></div>
+
+    <div class="hero-content ">
+       <h1 style="margin-top: 125px;">
+           Tradutor <b style="font-family: Degular Black; color: var(--dourado); " >&</b> Dicionário.
+       </h1>
+    </div>
+</section>
+</body>
+<script>
+    function abrirLogin() {
+    document.getElementById("loginOverlay").classList.add("ativo");
+}
+
+function fecharLogin() {
+    document.getElementById("loginOverlay").classList.remove("ativo");
+}
+</script>
+</html>
